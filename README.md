@@ -8,4 +8,4 @@ I’m learning GitHub and building cool stuff along the way.
 ## About this project
 “This is my personal Python practice repo. I’m documenting what I learn as I go, and you're welcome to learn along with me.”
 ## 📫 Reach Me
-[LinkedIn](https://linkedin.com/in/hendy)`
+[Hendy](https://github.com/yebin100200-ops/hendy)
